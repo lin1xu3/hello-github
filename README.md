@@ -15,3 +15,6 @@ git add -A
 git commit -m "feat: 说明"
 git push
 ```
+
+## 分支练习
+这个分支用于演示：新建分支 → 修改 → 提交 → 推送 → 提 PR。
